@@ -39,7 +39,6 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'debug_toolbar',
-    #"polls.apps.PollsConfig",
     "publishing.apps.PublishingConfig",
 ]
 
@@ -123,7 +122,7 @@ WSGI_APPLICATION = 'mysite.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'django_ course_work',      
+        'NAME': 'coursework_publishing_db',      
         'USER': 'postgres',           
         'PASSWORD': 'POSTGRES',     
         'HOST': '127.0.0.1',          
