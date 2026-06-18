@@ -39,7 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'debug_toolbar',
-    "polls.apps.PollsConfig",
+    #"polls.apps.PollsConfig",
+    "publishing.apps.PublishingConfig",
 ]
 
 MIDDLEWARE = [
